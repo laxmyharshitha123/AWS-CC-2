@@ -1,0 +1,35 @@
+## MODULE 2- AWS CORE SERVICES
+1.INTRODUCTION TO AWS MANAGEMENT CONSOLE :
+      the aws managemnent console is web based dashboard to access and manage the all aws services.it allows you to configure ,launch ,monitor and manage resources easily using a graphical interface(no coded needed).
+features : 1.centralized access : one login for all aws services.
+           2.search bar : quickly find any services.
+           3.service dashboard : view and monitor resouces across all the regions.
+           4.billing dashboard : track and usage and spending in real time.
+example : imagine you are managing multiple servers,storage,and db--instead of using diff tools.you lcan lohin to aws console and handle everything in one place.
+2.IAM (IDENTITY AND ACCESS MANAGEMNET) :
+      the IAM stands for identity and access management.it helps you securely control access to aws resources.you can create users,groups,roles,assign permissions and enable (MFA) multi factor authentication.i am the person who interacts with aws and create users for each teammate.
+components : 1.users : individual accounts with login credentials.
+             2.groups : collection of users with similar permissions.
+             3.roles : temporary access permissions for specific tasks or services.
+             4.policies : rules that define what actions are allowed.
+example : suppose your college project team using aws.you (the admin) you can create users for each teammate with specific permissions like EC2,S3,RDS.
+3.AMAZON ELASTIC COMPUTE CLOUD :
+     EC2 provides virtual servers (called "instances" and it act like a real computer) to run applications in the cloud.it like renting a computer from amazon data canters in the cloud.
+features : 1.scalable : increase or decrease the no.of instances anytime.
+           2.customizable : choose your own CPU,RAM,OS,and STORAGE.
+           3.pay as you go : pay only what you use
+           4.secure : run your server inside a vpc (private network).
+example : to host your college project website,you can launch an EC2 instance (ubuntu server)(EC2 is a service that provides virtual servers called EC2 instances.)install apache,upload your project files and access your site via the public ip address.
+4.AMAZON SIMPLE STORAGE SERVICE (S3) :
+     s3 stands for simple storage service -- it is used to store and retrive dats(files,images,vedios,backups,etc.) in the cloud.it stores the data as objects inside buckets.
+features :1.scalable : store unlimited data.
+          2.durable : 99.9999999999999%(11 nines) data durability.
+          3.secure : access control via iam & bucket ploicies.
+          4.accessible : files can be accessed globally using url's.
+example : upload 1000 student project images to an s3 bucket ,create folders by department,and share public links.
+5.AMAZON VIRTUAL PRIVATE CLOUD(VPC) :
+    it allows you to create a private network within aws.it gives you control over your ip address,subnets,route tables and security.
+components : 1.internet gateway : connects you vpc to the internet.
+            2.route tables : define how traffic flows.
+            3.security groups : control inbound and outbound traffic.
+example : host a web app--frontend in public subnet and database in private subnet
